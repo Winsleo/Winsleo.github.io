@@ -102,47 +102,33 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
     
-    // 论文发表筛选功能
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const publicationItems = document.querySelectorAll('.publication-item');
-    
-    filterBtns.forEach(btn => {
-        btn.addEventListener('click', function() {
-            // 移除所有active类
-            filterBtns.forEach(b => b.classList.remove('active'));
-            // 添加active类到当前按钮
-            this.classList.add('active');
-            
-            const filterValue = this.getAttribute('data-filter');
-            
-            publicationItems.forEach(item => {
-                if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
-                    item.style.display = 'grid';
-                    item.style.animation = 'fadeInUp 0.5s ease forwards';
-                } else {
-                    item.style.display = 'none';
-                }
-            });
+    // Fetch the video on demand. Only short previews loop.
+    const player = document.getElementById('paper-player');
+    const clip = player.querySelector('video');
+    const clipLinks = player.querySelector('.paper-links');
+    document.querySelectorAll('.paper-preview').forEach(button => {
+        button.addEventListener('click', () => {
+            const paper = button.closest('article');
+            player.querySelector('h3').textContent = paper.querySelector('h3').textContent.trim();
+            clipLinks.replaceChildren(...Array.from(paper.querySelectorAll('.paper-links a'), a => a.cloneNode(true)));
+            clip.poster = button.querySelector('img').src;
+            const full = button.hasAttribute('data-full');
+            clip.loop = !full;
+            clip.muted = !full;
+            clip.src = button.dataset.clip;
+            player.showModal();
+            clip.play().catch(() => { /* Native controls remain available. */ });
         });
     });
-    
-    // 摘要展开/收起功能
-    const abstractToggles = document.querySelectorAll('.abstract-toggle');
-    abstractToggles.forEach(toggle => {
-        toggle.addEventListener('click', function() {
-            const abstractContent = this.nextElementSibling;
-            const currentLang = localStorage.getItem('preferredLanguage') || 'zh';
-            
-            abstractContent.classList.toggle('show');
+    player.addEventListener('click', event => {
+        if (event.target === player) player.close();
+    });
+    player.addEventListener('close', () => {
+        clip.pause();
+        clip.removeAttribute('src');
+        clip.load();
+    });
 
-            if (abstractContent.classList.contains('show')) {
-                this.textContent = translations[currentLang]['hide_abstract'];
-            } else {
-                this.textContent = translations[currentLang]['show_abstract'];
-            }
-        });
-    });
-    
     // 项目类别筛选功能
     const categoryTabs = document.querySelectorAll('.category-tab');
     const projectCards = document.querySelectorAll('.project-card');

@@ -24,13 +24,13 @@ p, li, .edu-details p, .profile-affiliation, .contact-item span, .stat-item p, .
 a { color: var(--acc); }
 
 /* glass cards */
-.profile-card, .contact-info, .education-item, .work-item, .publication-item, .project-card, .award-item,
-.skill-category, .stat-item, .abstract-content, .csdn-stats .stat-item {
+.profile-card, .contact-info, .education-item, .work-item, .project-card, .award-item,
+.skill-category, .stat-item, .csdn-stats .stat-item {
     background: var(--glass) !important; backdrop-filter: blur(12px);
     border: 1px solid var(--line) !important; box-shadow: 0 8px 32px rgba(0,0,0,.35) !important;
     transition: transform .25s, border-color .25s, box-shadow .25s;
 }
-.education-item:hover, .work-item:hover, .publication-item:hover, .project-card:hover, .award-item:hover, .skill-category:hover {
+.education-item:hover, .work-item:hover, .project-card:hover, .award-item:hover, .skill-category:hover {
     transform: translateY(-3px); border-color: rgba(90,209,255,.5) !important;
     box-shadow: 0 10px 40px rgba(90,209,255,.15) !important;
 }
@@ -38,24 +38,24 @@ a { color: var(--acc); }
 .profile-img img { background: linear-gradient(160deg, rgba(90,209,255,.25), rgba(155,123,255,.25)); }
 
 /* buttons / chips */
-.filter-btn, .category-tab, .social-link, .pub-link, .abstract-toggle { background: rgba(255,255,255,.04) !important; color: var(--acc) !important; border-color: rgba(90,209,255,.45) !important; }
-.filter-btn.active, .filter-btn:hover, .category-tab.active, .category-tab:hover, .social-link:hover, .pub-link:hover {
+.category-tab, .social-link { background: rgba(255,255,255,.04) !important; color: var(--acc) !important; border-color: rgba(90,209,255,.45) !important; }
+.category-tab.active, .category-tab:hover, .social-link:hover {
     background: linear-gradient(90deg, var(--acc), var(--acc2)) !important; color: #06101f !important; border-color: transparent !important;
 }
 .lang-btn { background: transparent; color: var(--acc); border-color: var(--acc); }
 .lang-btn.active, .lang-btn:hover { background: var(--acc); color: #06101f; }
 .footer { background: rgba(4,7,14,.85) !important; border-top: 1px solid var(--line); }
-.publication-authors strong, .publication-authors b, strong, b { color: var(--head) !important; }
-strong.me, .publication-item strong { color: var(--acc) !important; }
+strong, b { color: var(--head) !important; }
+strong.me { color: var(--acc) !important; }
 .intro-text { text-shadow: 0 0 12px #070b16, 0 0 4px #070b16; }
 
 /* contrast fixes for remaining dark-on-dark text */
 .award-item span, .skill-category li, .research-interests li, .work-desc, .work-desc li, .work-details p,
-.contact-value, .publication-venue, .publication-authors, .metric, .project-period,
+.contact-value, .project-period,
 .project-content li, .project-features li, .project-description, .project-content p, .project-content ul li,
 .stat-item p, .csdn-stats .stat-item p, .edu-details p, .intro-text p { color: var(--text) !important; }
 .contact-label { color: #93a1c2 !important; }
-.skill-category h3, .contact-info h3, .csdn-stats .stat-item h3, .stat-item h3, .publication-title, .project-content h3 { color: var(--head) !important; }
+.skill-category h3, .contact-info h3, .csdn-stats .stat-item h3, .stat-item h3, .project-content h3 { color: var(--head) !important; }
 .project-card li, .project-card li * { color: var(--text); }
 .project-card li i, .research-interests li i { color: var(--acc) !important; }
 .project-org, .project-company { color: var(--acc) !important; }
@@ -85,11 +85,11 @@ html[data-theme="light"] .about-me { background: transparent !important; }
 html[data-theme="light"] .navbar { background: rgba(255,255,255,.7) !important; }
 html[data-theme="light"] .intro-text { text-shadow: none; }
 html[data-theme="light"] .profile-card, html[data-theme="light"] .education-item, html[data-theme="light"] .work-item,
-html[data-theme="light"] .publication-item, html[data-theme="light"] .project-card, html[data-theme="light"] .award-item,
+html[data-theme="light"] .project-card, html[data-theme="light"] .award-item,
 html[data-theme="light"] .skill-category, html[data-theme="light"] .contact-info, html[data-theme="light"] .csdn-stats .stat-item {
   box-shadow: 0 8px 28px rgba(30,60,120,.12) !important; }
-html[data-theme="light"] .filter-btn.active, html[data-theme="light"] .filter-btn:hover, html[data-theme="light"] .category-tab.active,
-html[data-theme="light"] .category-tab:hover, html[data-theme="light"] .social-link:hover, html[data-theme="light"] .pub-link:hover,
+html[data-theme="light"] .category-tab.active,
+html[data-theme="light"] .category-tab:hover, html[data-theme="light"] .social-link:hover,
 html[data-theme="light"] .lang-btn.active, html[data-theme="light"] .lang-btn:hover { color: #fff !important; }
 html[data-theme="light"] .footer { background: #14203d !important; }
 html[data-theme="light"] .video-modal .modal-content { background: #fff; }
@@ -119,27 +119,27 @@ body, button, input { font-family: var(--sans) !important; letter-spacing: .01em
 h1, h2, h3, h4, .profile-name, .section-title, .nav-logo h3, .publication-title { font-family: var(--display) !important; letter-spacing: normal; }
 
 /* small text: readable, slightly larger, more weight */
-p, li, .edu-details p, .work-details p, .publication-venue, .publication-authors, .project-description,
+p, li, .edu-details p, .work-details p, .project-description,
 .highlight-item, .contact-value, .stat-item p { font-size: 1rem; line-height: 1.7; font-weight: 400; }
-.edu-details p, .work-details p, .publication-venue, .contact-value, .profile-affiliation { font-weight: 500; }
+.edu-details p, .work-details p, .contact-value, .profile-affiliation { font-weight: 500; }
 
 /* labels / meta in monospace for a technical feel */
 .edu-year, .work-period, .project-period, .project-org, .project-company, .contact-label, .tech-tag,
-.pub-link, .filter-btn, .category-tab, .abstract-toggle, .lang-btn, .nav-link, .publication-year, .metric {
+.category-tab, .lang-btn, .nav-link {
   font-family: var(--mono) !important; font-weight: 500; letter-spacing: .02em;
 }
 .edu-year, .work-period, .project-period { font-size: .85rem; }
 .project-org, .project-company { font-size: .85rem; font-weight: 600; }
 .contact-label { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; }
-.tech-tag, .pub-link, .abstract-toggle { font-size: .8rem; }
+.tech-tag { font-size: .8rem; }
 .nav-link { font-size: .9rem; }
 .profile-title { font-family: var(--display) !important; }
 
 /* Chinese text: avoid mono/letter-spacing artifacts */
 html[lang="zh-CN"] .edu-year, html[lang="zh-CN"] .work-period, html[lang="zh-CN"] .project-period,
 html[lang="zh-CN"] .project-org, html[lang="zh-CN"] .project-company, html[lang="zh-CN"] .tech-tag,
-html[lang="zh-CN"] .pub-link, html[lang="zh-CN"] .filter-btn, html[lang="zh-CN"] .category-tab,
-html[lang="zh-CN"] .abstract-toggle, html[lang="zh-CN"] .nav-link, html[lang="zh-CN"] .contact-label { letter-spacing: .03em; }
+html[lang="zh-CN"] .category-tab,
+html[lang="zh-CN"] .nav-link, html[lang="zh-CN"] .contact-label { letter-spacing: .03em; }
 
 /* World Field background */
 #world-field { position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none; opacity: .4; }

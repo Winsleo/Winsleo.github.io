@@ -202,109 +202,93 @@
     </section>
 
     <!-- Publications -->
-    <section id="publications" class="publications">
+    <section id="publications" class="publications" aria-labelledby="papers-heading">
         <div class="container">
-            <h2 class="section-title" data-i18n="publications_section_title">论文发表</h2>
-            
-            <div class="publications-list">
-                <article class="publication-item" data-category="conference">
-                    <div class="publication-year">2025</div>
-                    <div class="publication-content">
-                        <h3 class="publication-title" data-i18n="pub1_title">
-                            GPGS: Geometric Priors for 3D Gaussian Splatting in Structural Environments
-                        </h3>
-                        <p class="publication-authors" data-i18n="pub1_authors">
-                            Ziwei Xu*, Wen Chen*†, <strong>Shilong Wang</strong>, Zile Ouyang, Shengwei Bian and Shunbo Zhou†
-                        </p>
-                        <p class="publication-venue">
-                            <i class="fas fa-book"></i>
-                            IROS2025
-                        </p>
-                        <div class="publication-links">
-                            <a href="papers/IROS25_1391_FI.pdf" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-file-pdf"></i> PDF</a>
-                            <a href="https://ieeexplore.ieee.org/document/11247045" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-external-link-alt"></i> IEEE</a>
-                            <a href="videos/IROS25.mp4" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-video"></i> <span data-i18n="pub_video">视频</span></a>
-                        </div>
-                        <div class="publication-abstract">
-                            <button class="abstract-toggle" data-i18n="show_abstract">显示摘要</button>
-                            <div class="abstract-content" data-i18n="pub1_abstract">
-                            </div>
-                        </div>
-                    </div>
-                </article>
+            <h2 id="papers-heading" data-i18n="publications_section_title">代表论文</h2>
 
-                <article class="publication-item" data-category="preprint">
-                    <div class="publication-year">2026</div>
-                    <div class="publication-content">
-                        <h3 class="publication-title">
-                            PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations
-                        </h3>
-                        <p class="publication-authors">
-                            Travis Davies, Wentao Ma, Lihao Guo, Tengfei Ma, Xiaowen Chang, Jiafeng Xu, <strong>Shilong Wang</strong>, Yiqi Deng, Shaowen He, Xiaoqi Li, Qian Zhu, Ran Cheng and Hao Dong
-                        </p>
-                        <p class="publication-venue">
-                            <i class="fas fa-book"></i>
-                            arXiv:2611.04870
-                        </p>
-                        <div class="publication-links">
-                            <a href="https://arxiv.org/pdf/2611.04870" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-file-pdf"></i> PDF</a>
-                            <a href="https://arxiv.org/abs/2611.04870" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-external-link-alt"></i> arXiv</a>
-                            <a href="https://qyrotech.github.io/PrimeSim-website/" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-globe"></i> <span data-i18n="pub_project">项目主页</span></a>
-                            <a href="https://github.com/QyroTech/PrimeSim" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-code"></i> <span data-i18n="pub_code">代码</span></a>
-                            <a href="https://huggingface.co/qiyuan-robot/PrimeSim" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-cube"></i> <span data-i18n="pub_model">模型</span></a>
-                        </div>
-                        <div class="publication-abstract">
-                            <button class="abstract-toggle" data-i18n="show_abstract">显示摘要</button>
-                            <div class="abstract-content" data-i18n="primesim_abstract">
-                            </div>
-                        </div>
+            <article class="publication-item">
+                <button type="button" class="paper-preview" data-clip="videos/IROS25.mp4" data-full
+                        aria-haspopup="dialog" aria-labelledby="gpgs-play gpgs-title">
+                    <img loading="lazy" src="images/GPGS.webp" alt="">
+                    <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                    <span class="paper-duration" aria-hidden="true">2:50</span>
+                    <span hidden id="gpgs-play" data-i18n="pub_play_full">播放完整视频</span>
+                </button>
+                <div class="publication-content">
+                    <span class="paper-venue paper-gpgs">IROS2025</span>
+                    <h3 id="gpgs-title" class="publication-title">
+                        <a href="papers/IROS25_1391_FI.pdf" target="_blank" rel="noopener">GPGS: Geometric Priors for 3D Gaussian Splatting in Structural Environments</a>
+                    </h3>
+                    <p class="publication-authors">Ziwei Xu<sup>*</sup>, Wen Chen<sup>*†</sup>, <strong>Shilong Wang</strong>, Zile Ouyang, Shengwei Bian, Shunbo Zhou<sup>†</sup></p>
+                    <div class="paper-links">
+                        <a href="papers/IROS25_1391_FI.pdf" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> <span data-i18n="pub_paper">论文</span></a>
+                        <a href="https://ieeexplore.ieee.org/document/11247045" target="_blank" rel="noopener"><i class="fas fa-globe" aria-hidden="true"></i> IEEE Xplore</a>
+                        <a href="videos/IROS25.mp4" target="_blank" rel="noopener"><i class="fas fa-video" aria-hidden="true"></i> <span data-i18n="pub_video">完整视频</span></a>
                     </div>
-                </article>
+                </div>
+            </article>
 
-                <article class="publication-item" data-category="preprint">
-                    <div class="publication-year">2023</div>
-                    <div class="publication-content">
-                        <h3 class="publication-title" data-i18n="pub2_title">
-                            基于形状先验的物体级SLAM算法研究
-                        </h3>
-                        <p class="publication-authors" data-i18n="pub2_authors">
-                            毕业论文
-                        </p>
-                        <div class="publication-links">
-                            <a href="https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&uniplatform=NZKPT" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-file-pdf"></i> PDF</a>
-                            <a href="https://github.com/Winsleo/ref_liom" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-code"></i> <span data-i18n="pub_code">代码</span></a>
-                            <a href="videos/ref_liom.mp4" target="_blank" rel="noopener" class="pub-link"><i class="fas fa-video"></i> <span data-i18n="pub_video">视频</span></a>
-                        </div>
-                        
-                        <div class="publication-abstract">
-                            <button class="abstract-toggle" data-i18n="show_abstract">显示摘要</button>
-                            <div class="abstract-content" data-i18n="pub2_abstract">
-                                本文提出了一种基于注意力机制的多模态融合方法，用于改进图像描述生成任务。通过设计新颖的跨模态注意力模块，我们的方法能够更好地捕捉图像和文本之间的语义关联...
-                            </div>
-                        </div>
+            <article class="publication-item">
+                <button type="button" class="paper-preview" data-clip="videos/primesim-preview.mp4"
+                        aria-haspopup="dialog" aria-labelledby="primesim-play primesim-title">
+                    <img loading="lazy" src="images/primesim-preview.webp" alt="">
+                    <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                    <span class="paper-duration" aria-hidden="true">0:08</span>
+                    <span hidden id="primesim-play" data-i18n="pub_preview">播放预览</span>
+                </button>
+                <div class="publication-content">
+                    <span class="paper-venue paper-primesim">arXiv 2026</span>
+                    <h3 id="primesim-title" class="publication-title">
+                        <a href="https://arxiv.org/abs/2611.04870" target="_blank" rel="noopener">PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations</a>
+                    </h3>
+                    <p class="publication-authors">Travis Davies, Wentao Ma, Lihao Guo, Tengfei Ma, Xiaowen Chang, Jiafeng Xu, <strong>Shilong Wang</strong>, Yiqi Deng, Shaowen He, Xiaoqi Li, Qian Zhu, Ran Cheng, Hao Dong</p>
+                    <div class="paper-links">
+                        <a href="https://arxiv.org/pdf/2611.04870" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> <span data-i18n="pub_paper">论文</span></a>
+                        <a href="https://qyrotech.github.io/PrimeSim-website/" target="_blank" rel="noopener"><i class="fas fa-globe" aria-hidden="true"></i> <span data-i18n="pub_project">项目主页</span></a>
+                        <a href="https://github.com/QyroTech/PrimeSim" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="pub_code">代码</span></a>
+                        <a href="https://huggingface.co/qiyuan-robot/PrimeSim" target="_blank" rel="noopener"><i class="fas fa-cube" aria-hidden="true"></i> <span data-i18n="pub_model">模型</span></a>
                     </div>
-                </article>
-            </div>
-            
-            <!-- <div class="publication-stats">
-                <div class="stat-item">
-                    <h3>15+</h3>
-                    <p data-i18n="stats_publications">发表论文</p>
                 </div>
-                <div class="stat-item">
-                    <h3>500+</h3>
-                    <p data-i18n="stats_citations">总引用量</p>
+            </article>
+
+            <article class="publication-item">
+                <button type="button" class="paper-preview" data-clip="videos/slam-preview.mp4"
+                        aria-haspopup="dialog" aria-labelledby="slam-play slam-title">
+                    <img loading="lazy" src="images/slam-preview.webp" alt="">
+                    <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                    <span class="paper-duration" aria-hidden="true">0:12</span>
+                    <span hidden id="slam-play" data-i18n="pub_preview">播放预览</span>
+                </button>
+                <div class="publication-content">
+                    <span class="paper-venue paper-slam"><span data-i18n="pub_thesis">硕士论文</span> 2023</span>
+                    <h3 id="slam-title" class="publication-title">
+                        <a href="https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&amp;uniplatform=NZKPT" target="_blank" rel="noopener"><span data-i18n="pub2_title">基于形状先验的物体级 SLAM 算法研究</span></a>
+                    </h3>
+                    <p class="publication-authors"><strong>Shilong Wang</strong> · <span data-i18n="pub_hit">哈尔滨工业大学</span></p>
+                    <div class="paper-links">
+                        <a href="https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&amp;uniplatform=NZKPT" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> <span data-i18n="pub_thesis_link">学位论文</span></a>
+                        <a href="https://github.com/Winsleo/ref_liom" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="pub_code">代码</span></a>
+                        <a href="videos/ref_liom.mp4" target="_blank" rel="noopener"><i class="fas fa-video" aria-hidden="true"></i> <span data-i18n="pub_video">完整视频</span></a>
+                    </div>
                 </div>
-                <div class="stat-item">
-                    <h3>12</h3>
-                    <p>h-index</p>
-                </div>
-                <div class="stat-item">
-                    <h3>3</h3>
-                    <p data-i18n="stats_ccfa">CCF A类会议</p>
-                </div>
-            </div> -->
+            </article>
+
+            <p class="paper-notes" data-i18n="pub_notes">* 共同第一作者　·　† 通讯作者</p>
         </div>
+
+        <dialog id="paper-player" aria-labelledby="clip-title">
+            <div class="paper-player-bar">
+                <h3 id="clip-title"></h3>
+                <form method="dialog">
+                    <button type="submit" autofocus>
+                        <i class="fas fa-xmark" aria-hidden="true"></i>
+                        <span class="paper-sr" data-i18n="pub_close">关闭</span>
+                    </button>
+                </form>
+            </div>
+            <video controls playsinline preload="none"></video>
+            <div class="paper-links"></div>
+        </dialog>
     </section>
 
     <!-- Projects -->
