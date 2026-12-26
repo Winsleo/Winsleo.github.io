@@ -11,7 +11,7 @@
     <meta name="twitter:card" content="summary">
     <link rel="icon" href="images/profile.webp" type="image/webp">
     <title data-i18n="headTitle"></title>
-    <link rel="stylesheet" href="styles.css?v=ead94f209d">
+    <link rel="stylesheet" href="styles.css?v=341c6d0fa1">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -287,9 +287,9 @@
                 </div>
             </div>
 
-            <div id="research-projects">
-                <article class="research-project" aria-labelledby="reconstruction-title">
-                    <button type="button" class="research-preview video-btn" data-video-src="videos/dynamic_removal.mp4"
+            <div class="project-list" id="research-projects">
+                <article class="project-row" aria-labelledby="reconstruction-title">
+                    <button type="button" class="project-preview video-btn" data-video-src="videos/dynamic_removal.mp4"
                             aria-haspopup="dialog" aria-labelledby="reconstruction-play reconstruction-title">
                         <img loading="lazy" src="images/dynamic_removal.webp" alt="">
                         <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
@@ -297,8 +297,8 @@
                         <span hidden id="reconstruction-play" data-i18n="pub_play_full">播放完整视频</span>
                     </button>
                     <div>
-                        <div class="research-meta">
-                            <span class="research-dates">2023.08 – 2025.04</span>
+                        <div class="project-meta">
+                            <span class="project-dates">2023.08 – 2025.04</span>
                             <span data-i18n="project1_type"></span>
                         </div>
                         <h3 id="reconstruction-title" data-i18n="project1_title"></h3>
@@ -315,8 +315,8 @@
                     </div>
                 </article>
 
-                <article class="research-project" aria-labelledby="video-nav-title">
-                    <button type="button" class="research-preview video-btn" data-video-src="videos/Video-LLM-Nav.mp4"
+                <article class="project-row" aria-labelledby="video-nav-title">
+                    <button type="button" class="project-preview video-btn" data-video-src="videos/Video-LLM-Nav.mp4"
                             aria-haspopup="dialog" aria-labelledby="video-nav-play video-nav-title">
                         <img loading="lazy" src="images/Video-LLM-Nav.webp" alt="">
                         <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
@@ -324,8 +324,8 @@
                         <span hidden id="video-nav-play" data-i18n="pub_play_full">播放完整视频</span>
                     </button>
                     <div>
-                        <div class="research-meta">
-                            <span class="research-dates">2024.04 – 2024.08</span>
+                        <div class="project-meta">
+                            <span class="project-dates">2024.04 – 2024.08</span>
                             <span data-i18n="project_nav1_type"></span>
                         </div>
                         <h3 id="video-nav-title" data-i18n="project_nav1_title"></h3>
@@ -344,8 +344,8 @@
                     </div>
                 </article>
 
-                <article class="research-project" aria-labelledby="image-nav-title">
-                    <button type="button" class="research-preview video-btn" data-video-src="videos/ImageGoal-Nav.mp4"
+                <article class="project-row" aria-labelledby="image-nav-title">
+                    <button type="button" class="project-preview video-btn" data-video-src="videos/ImageGoal-Nav.mp4"
                             aria-haspopup="dialog" aria-labelledby="image-nav-play image-nav-title">
                         <img loading="lazy" src="images/ImageGoal-Nav.webp" alt="">
                         <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
@@ -353,8 +353,8 @@
                         <span hidden id="image-nav-play" data-i18n="pub_play_full">播放完整视频</span>
                     </button>
                     <div>
-                        <div class="research-meta">
-                            <span class="research-dates">2024.02 – 2024.04</span>
+                        <div class="project-meta">
+                            <span class="project-dates">2024.02 – 2024.04</span>
                             <span data-i18n="project_nav2_type"></span>
                         </div>
                         <h3 id="image-nav-title" data-i18n="project_nav2_title"></h3>
@@ -365,8 +365,8 @@
                     </div>
                 </article>
 
-                <article class="research-project" aria-labelledby="slam-title">
-                    <button type="button" class="research-preview video-btn" data-video-src="videos/ref_liom.mp4"
+                <article class="project-row" aria-labelledby="slam-title">
+                    <button type="button" class="project-preview video-btn" data-video-src="videos/ref_liom.mp4"
                             aria-haspopup="dialog" aria-labelledby="slam-play slam-title">
                         <img loading="lazy" src="images/ref_liom.webp" alt="">
                         <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
@@ -374,8 +374,8 @@
                         <span hidden id="slam-play" data-i18n="pub_play_full">播放完整视频</span>
                     </button>
                     <div>
-                        <div class="research-meta">
-                            <span class="research-dates">2022 – 2023</span>
+                        <div class="project-meta">
+                            <span class="project-dates">2022 – 2023</span>
                             <span data-i18n="project_thesis_type"></span>
                         </div>
                         <h3 id="slam-title" data-i18n="project_thesis_title"></h3>
@@ -388,130 +388,117 @@
                 </article>
             </div>
 
-            <div class="projects-grid" id="competition-projects" hidden>
-                <div class="project-card software" data-category="software">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-trophy"></i>
-                        </div>
+            <div class="project-list" id="competition-projects" hidden>
+                <article class="project-row" aria-labelledby="robomaster-title">
+                    <button type="button" class="project-preview video-btn" data-video-src="videos/RMUA.mp4"
+                            aria-haspopup="dialog" aria-labelledby="robomaster-play robomaster-title">
+                        <img loading="lazy" src="images/robomaster-preview.webp" alt="">
+                        <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                        <span class="paper-duration" aria-hidden="true">1:37</span>
+                        <span hidden id="robomaster-play" data-i18n="pub_play_full">播放完整视频</span>
+                    </button>
+                    <div>
                         <div class="project-meta">
-                            <span class="project-type" data-i18n="project2_type"></span>
-                            <span class="project-period">2020.10 - 2022.05</span>
+                            <span class="project-dates">2020.10 – 2022.05</span>
+                            <span data-i18n="project2_type"></span>
                         </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 data-i18n="project2_title"></h3>
-                        <p class="project-description" data-i18n="project2_desc">
-                        </p>
-                        <div class="project-highlights">
-                            <div class="highlight-item">
-                                <i class="fas fa-crosshairs"></i>
-                                <span data-i18n="project2_h1"></span>
-                            </div>
-                            <div class="highlight-item">
-                                <i class="fas fa-users-cog"></i>
-                                <span data-i18n="project2_h2"></span>
-                            </div>
-                        </div>
-                        <!-- <div class="project-links">
-                            <span data-i18n="project2_code_link" data-i18n-html></span>
-                        </div> -->
-                        <div class="project-links">
+                        <h3 id="robomaster-title" data-i18n="project2_title"></h3>
+                        <p data-i18n="project2_desc"></p>
+                        <div class="paper-links">
                             <span data-i18n="project2_competition_link" data-i18n-html></span>
                             <span data-i18n="project2_award_link" data-i18n-html></span>
-                        </div>
-                        
-                        <div class="project-video-preview video-btn" data-video-src="videos/RMUA.mp4">
-                            <img loading="lazy" src="images/RMUA.webp" alt="Project 2 Preview">
-                            <div class="play-icon">
-                                <i class="fas fa-play"></i>
-                            </div>
+                            <details>
+                                <summary><span data-i18n="project_highlights">项目要点</span> <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                                <ul>
+                                    <li data-i18n="project2_h1"></li>
+                                    <li data-i18n="project2_h2"></li>
+                                </ul>
+                            </details>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
 
-            <div class="projects-grid" id="hands-on-projects" hidden>
-                <div class="project-card personal" data-category="personal">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-compass"></i>
-                        </div>
+            <div class="project-list" id="hands-on-projects" hidden>
+                <article class="project-row" aria-labelledby="vln-title">
+                    <a class="project-preview" href="https://github.com/Winsleo/vln_platform"
+                       target="_blank" rel="noopener" aria-labelledby="vln-code vln-title">
+                        <img loading="lazy" src="images/vln.svg" alt="">
+                        <span class="repo-mark" aria-hidden="true"><i class="fab fa-github"></i><i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <div>
                         <div class="project-meta">
-                            <span class="project-type" data-i18n="project_vln_type"></span>
-                            <span class="project-period">2025.08 - 2025.10</span>
+                            <span class="project-dates">2025.08 – 2025.10</span>
+                            <span data-i18n="project_vln_type"></span>
+                        </div>
+                        <h3 id="vln-title" data-i18n="project_vln_title"></h3>
+                        <p data-i18n="project_vln_desc"></p>
+                        <div class="paper-links">
+                            <span id="vln-code" data-i18n="project_vln_code_link" data-i18n-html></span>
                         </div>
                     </div>
-                    <div class="project-content">
-                        <h3 data-i18n="project_vln_title"></h3>
-                        <p class="project-description" data-i18n="project_vln_desc"></p>
-                        <div class="project-links">
-                            <span data-i18n="project_vln_code_link" data-i18n-html></span>
-                        </div>
-                    </div>
-                </div>
+                </article>
 
-                <div class="project-card personal" data-category="personal">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-paw"></i>
-                        </div>
+                <article class="project-row" aria-labelledby="legged-title">
+                    <a class="project-preview" href="https://github.com/Winsleo/legged-loco"
+                       target="_blank" rel="noopener" aria-labelledby="legged-code legged-title">
+                        <img loading="lazy" src="images/legged.svg" alt="">
+                        <span class="repo-mark" aria-hidden="true"><i class="fab fa-github"></i><i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <div>
                         <div class="project-meta">
-                            <span class="project-type" data-i18n="project_legged_type"></span>
-                            <span class="project-period">2025.07 - 2025.08</span>
+                            <span class="project-dates">2025.07 – 2025.08</span>
+                            <span data-i18n="project_legged_type"></span>
                         </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 data-i18n="project_legged_title"></h3>
-                        <p class="project-description" data-i18n="project_legged_desc"></p>
-                        <div class="project-links">
-                            <span data-i18n="project_legged_code_link" data-i18n-html></span>
+                        <h3 id="legged-title" data-i18n="project_legged_title"></h3>
+                        <p data-i18n="project_legged_desc"></p>
+                        <div class="paper-links">
+                            <span id="legged-code" data-i18n="project_legged_code_link" data-i18n-html></span>
                             <span data-i18n="project_legged_blog1_link" data-i18n-html></span>
                             <span data-i18n="project_legged_blog2_link" data-i18n-html></span>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="project-card personal" data-category="personal">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-cube"></i>
-                        </div>
+                <article class="project-row" aria-labelledby="pose-title">
+                    <a class="project-preview" href="https://github.com/Winsleo/FoundationPose_Evaluation"
+                       target="_blank" rel="noopener" aria-labelledby="pose-code pose-title">
+                        <img loading="lazy" src="images/pose.svg" alt="">
+                        <span class="repo-mark" aria-hidden="true"><i class="fab fa-github"></i><i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <div>
                         <div class="project-meta">
-                            <span class="project-type" data-i18n="project_fp_type"></span>
-                            <span class="project-period">2025.05</span>
+                            <span class="project-dates">2025.05</span>
+                            <span data-i18n="project_fp_type"></span>
                         </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 data-i18n="project_fp_title"></h3>
-                        <p class="project-description" data-i18n="project_fp_desc"></p>
-                        <div class="project-links">
-                            <span data-i18n="project_fp_code_link" data-i18n-html></span>
+                        <h3 id="pose-title" data-i18n="project_fp_title"></h3>
+                        <p data-i18n="project_fp_desc"></p>
+                        <div class="paper-links">
+                            <span id="pose-code" data-i18n="project_fp_code_link" data-i18n-html></span>
                             <span data-i18n="project_fp_blog_link" data-i18n-html></span>
                         </div>
                     </div>
-                </div>
+                </article>
 
-                <div class="project-card personal" data-category="personal">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-microchip"></i>
-                        </div>
+                <article class="project-row" aria-labelledby="cuda-title">
+                    <a class="project-preview" href="https://github.com/Winsleo/General-parallel-genetic-algorithm-on-GPU"
+                       target="_blank" rel="noopener" aria-labelledby="cuda-code cuda-title">
+                        <img loading="lazy" src="images/cuda.svg" alt="">
+                        <span class="repo-mark" aria-hidden="true"><i class="fab fa-github"></i><i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </a>
+                    <div>
                         <div class="project-meta">
-                            <span class="project-type" data-i18n="project3_type"></span>
-                            <span class="project-period">2021.07 - 2021.08</span>
+                            <span class="project-dates">2021.07 – 2021.08</span>
+                            <span data-i18n="project3_type"></span>
                         </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 data-i18n="project3_title"></h3>
-                        <p class="project-description" data-i18n="project3_desc">
-                        </p>
-                        <div class="project-links">
-                            <span data-i18n="project3_code_link" data-i18n-html></span>
+                        <h3 id="cuda-title" data-i18n="project3_title"></h3>
+                        <p data-i18n="project3_desc"></p>
+                        <div class="paper-links">
+                            <span id="cuda-code" data-i18n="project3_code_link" data-i18n-html></span>
                             <span data-i18n="project3_blog_link" data-i18n-html></span>
                         </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
@@ -621,7 +608,7 @@
         </div>
     </footer>
 
-    <script src="translations.js?v=b4ddbe1885"></script>
+    <script src="translations.js?v=3c2df77a35"></script>
     <script src="script.js?v=4067405623"></script>
     <script src="worldfield.js"></script>
     <script src="theme-toggle.js"></script>

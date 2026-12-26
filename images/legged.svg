@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Quadruped locomotion on stairs</title>
+  <defs>
+    <radialGradient id="bg" cx="55%" cy="46%" r="69%">
+      <stop stop-color="#183d64"/><stop offset="1" stop-color="#071426"/>
+    </radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#a1d9ff" opacity=".22"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h480v270H0z"/>
+  <path fill="url(#grid)" d="M0 0h480v270H0z"/>
+  <defs>
+    <linearGradient id="step" x2="0" y2="1"><stop stop-color="#225280"/><stop offset="1" stop-color="#0a1c38"/></linearGradient>
+    <linearGradient id="armor" x2=".2" y2="1"><stop stop-color="#ecf9ff"/><stop offset="1" stop-color="#73c2ed"/></linearGradient>
+  </defs>
+  <g>
+    <path fill="#193c66" stroke="#30618d" d="M373 118l-24-16h60l24 16z"/>
+    <path fill="url(#step)" stroke="#406c9e" d="M373 118h60v162h-60z"/>
+    <path stroke="#77c8e8" stroke-width="2.5" d="M373 118h60"/>
+    <path fill="#193c66" stroke="#30618d" d="M313 147l-24-16h60l24 16z"/>
+    <path fill="url(#step)" stroke="#406c9e" d="M313 147h60v133h-60z"/>
+    <path stroke="#77c8e8" stroke-width="2.5" d="M313 147h60"/>
+    <path fill="#193c66" stroke="#30618d" d="M253 176l-24-16h60l24 16z"/>
+    <path fill="url(#step)" stroke="#406c9e" d="M253 176h60v104h-60z"/>
+    <path stroke="#77c8e8" stroke-width="2.5" d="M253 176h60"/>
+    <path fill="#193c66" stroke="#30618d" d="M193 205l-24-16h60l24 16z"/>
+    <path fill="url(#step)" stroke="#406c9e" d="M193 205h60v75h-60z"/>
+    <path stroke="#77c8e8" stroke-width="2.5" d="M193 205h60"/>
+    <path fill="#193c66" stroke="#30618d" d="M18 234l-24-16h175l24 16z"/>
+    <path fill="url(#step)" stroke="#406c9e" d="M18 234h175v46h-175z"/>
+    <path stroke="#77c8e8" stroke-width="2.5" d="M18 234h175"/>
+  </g>
+  <path stroke="#ffcb73" stroke-width="3" stroke-dasharray="4 8" d="M283 168Q313 96 402 109"/>
+  <path fill="#ffcb73" d="M398 101l12 10-16 5z"/>
+  <g fill="#ffca6c">
+    <ellipse cx="153" cy="234" rx="21" ry="3"/>
+    <ellipse cx="280" cy="165" rx="15" ry="3"/>
+  </g>
+  <g>
+    <g stroke="#5181aa" fill="#133357">
+      <path d="M145 116L115 162 157 208" stroke="#071b36" stroke-width="23"/>
+      <path d="M145 116L115 162" stroke-width="17"/>
+      <path d="M145 116L115 162" stroke="#285676" stroke-width="9"/>
+      <path d="M115 162L157 208" stroke-width="10"/>
+      <circle cx="145" cy="116" r="16" stroke-width="4"/>
+      <circle cx="145" cy="116" r="6" fill="#091a33"/>
+      <circle cx="115" cy="162" r="10" stroke-width="3"/>
+      <circle cx="157" cy="208" r="8" fill="#07172a" stroke-width="3"/>
+    </g>
+    <g stroke="#5181aa" fill="#133357">
+      <path d="M258 86L227 125 280 157" stroke="#071b36" stroke-width="23"/>
+      <path d="M258 86L227 125" stroke-width="17"/>
+      <path d="M258 86L227 125" stroke="#285676" stroke-width="9"/>
+      <path d="M227 125L280 157" stroke-width="10"/>
+      <circle cx="258" cy="86" r="16" stroke-width="4"/>
+      <circle cx="258" cy="86" r="6" fill="#091a33"/>
+      <circle cx="227" cy="125" r="10" stroke-width="3"/>
+      <circle cx="280" cy="157" r="8" fill="#07172a" stroke-width="3"/>
+    </g>
+    <g transform="rotate(-14 220 101)">
+      <path fill="#254464" stroke="#6b94bf" stroke-width="2" d="M132 83l14-20h128l24 17v37l-23 15H155l-23-19z"/>
+      <path fill="url(#armor)" d="M132 83l14-20h128l24 17H155l-12 12z"/>
+      <path fill="#133256" stroke="#7dc3e5" stroke-width="2" d="M154 82h148l-10 36-30 4h-71l-37-11z"/>
+      <path fill="url(#armor)" d="M166 84h123l-26 25h-70z"/>
+      <path fill="#142842" stroke="#c6f3ff" stroke-width="3" d="M282 69h32l8 12v21l-32 4z"/>
+      <path stroke="#61f8ec" stroke-width="6" d="M301 81h13"/>
+      <path stroke="#26577a" stroke-width="5" d="M202 91l6 9m6-9 6 9m6-9 6 9m6-9 6 9"/>
+      <path stroke="#64d9ff" stroke-width="4" d="M128 91l-5 9"/>
+    </g>
+    <g stroke="#b5edff" fill="#17618d">
+      <path d="M171 132L122 183 153 226" stroke="#071b36" stroke-width="23"/>
+      <path d="M171 132L122 183" stroke-width="17"/>
+      <path d="M171 132L122 183" stroke="#468cb5" stroke-width="9"/>
+      <path d="M122 183L153 226" stroke-width="10"/>
+      <circle cx="171" cy="132" r="16" stroke-width="4"/>
+      <circle cx="171" cy="132" r="6" fill="#091a33"/>
+      <circle cx="122" cy="183" r="10" stroke-width="3"/>
+      <circle cx="153" cy="226" r="8" fill="#07172a" stroke-width="3"/>
+    </g>
+    <g stroke="#b5edff" fill="#17618d">
+      <path d="M286 103L255 153 322 134" stroke="#071b36" stroke-width="23"/>
+      <path d="M286 103L255 153" stroke-width="17"/>
+      <path d="M286 103L255 153" stroke="#468cb5" stroke-width="9"/>
+      <path d="M255 153L322 134" stroke-width="10"/>
+      <circle cx="286" cy="103" r="16" stroke-width="4"/>
+      <circle cx="286" cy="103" r="6" fill="#091a33"/>
+      <circle cx="255" cy="153" r="10" stroke-width="3"/>
+      <circle cx="322" cy="134" r="8" fill="#07172a" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
