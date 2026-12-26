@@ -58,10 +58,6 @@ const translations = {
         "pub_project": "项目主页",
         "pub_model": "模型",
         "pub_video": "完整视频",
-        "pub_thesis": "硕士论文",
-        "pub_thesis_link": "学位论文",
-        "pub2_title": "基于形状先验的物体级 SLAM 算法研究",
-        "pub_hit": "哈尔滨工业大学",
         "pub_notes": "* 共同第一作者　·　† 通讯作者",
         "pub_play_full": "播放完整视频",
         "pub_preview": "播放预览",
@@ -159,11 +155,10 @@ const translations = {
         "project_fp_blog_link": "<a href=\"https://blog.csdn.net/wsl_longwudi/article/details/146921280?fromshare=blogdetail&sharetype=blogdetail&sharerId=146921280&sharerefer=PC&sharesource=wsl_longwudi&sharefrom=from_link\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-blog\"></i> 博客</a>",
         
         // Thesis Project (Master's)
-        "project_thesis_type": "研究项目",
-        "project_thesis_title": "基于形状先验的物体级SLAM算法研究（硕士毕业论文）",
+        "project_thesis_type": "王世隆 · 哈尔滨工业大学",
+        "project_thesis_link": "学位论文",
+        "project_thesis_title": "基于形状先验的物体级 SLAM 算法研究（硕士论文）",
         "project_thesis_desc": "以已知几何模型（Neural SDF 或 Mesh）的物体实例为路标，在激光惯性SLAM中引入物体路标约束构建联合优化问题，提升轨迹与地图的全局一致性；并利用物体形状先验实现地图补全，提高建图效率。",
-        "project_thesis_pdf_link": "<a href=\"https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&uniplatform=NZKPT\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-file-pdf\"></i> PDF</a>",
-        "project_thesis_code_link": "<a href=\"https://github.com/Winsleo/ref_liom\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> 代码</a>",
         // Awards
         "awards_section_title": "获奖情况",
         "award1": "华为 红衫奖",
@@ -245,10 +240,6 @@ const translations = {
         "pub_project": "Project",
         "pub_model": "Model",
         "pub_video": "Full video",
-        "pub_thesis": "Master’s thesis",
-        "pub_thesis_link": "Thesis",
-        "pub2_title": "Shape-prior-based Object-oriented SLAM Algorithm",
-        "pub_hit": "Harbin Institute of Technology",
         "pub_notes": "* Equal contribution  ·  † Corresponding author",
         "pub_play_full": "Play full video",
         "pub_preview": "Play preview",
@@ -346,11 +337,10 @@ const translations = {
         "project_fp_blog_link": "<a href=\"https://blog.csdn.net/wsl_longwudi/article/details/146921280?fromshare=blogdetail&sharetype=blogdetail&sharerId=146921280&sharerefer=PC&sharesource=wsl_longwudi&sharefrom=from_link\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-blog\"></i> Blog</a>",
         
         // Thesis Project (Master's)
-        "project_thesis_type": "Research Project",
+        "project_thesis_type": "Shilong Wang · Harbin Institute of Technology",
+        "project_thesis_link": "Thesis",
         "project_thesis_title": "Shape-prior-based Object-oriented SLAM Algorithm (Master's Thesis)",
         "project_thesis_desc": "Treat object instances with known geometric models (Neural SDF or Mesh) as landmarks and introduce object-landmark constraints into LiDAR–inertial SLAM to formulate a joint optimization that improves global consistency; leverage shape priors for map completion to enhance efficiency.",
-        "project_thesis_pdf_link": "<a href=\"https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&uniplatform=NZKPT\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-file-pdf\"></i> PDF</a>",
-        "project_thesis_code_link": "<a href=\"https://github.com/Winsleo/ref_liom\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> Code</a>",
         // Awards
         "awards_section_title": "Awards & Honors",
         "award1": "Huawei Redwood Award",

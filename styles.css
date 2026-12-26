@@ -322,6 +322,14 @@ body {
     transition: transform 0.3s ease;
 }
 
+button.project-video-preview {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
 .project-video-preview:hover {
     transform: scale(1.03);
 }
@@ -832,7 +840,6 @@ body {
 }
 
 .paper-primesim { background: #1d2740; color: #afbdff; }
-.paper-slam { background: #192938; color: #a9cbe6; }
 
 .publications .publication-title {
     font-size: clamp(19px, 1.55vw, 21px);
@@ -899,7 +906,6 @@ html[data-theme="light"] .publications {
 
 html[data-theme="light"] .paper-gpgs { background: #ddf5f1; }
 html[data-theme="light"] .paper-primesim { background: #edf0fc; color: #4257a7; }
-html[data-theme="light"] .paper-slam { background: #e2edf6; color: #295779; }
 
 #paper-player {
     width: min(92vw, 920px);

@@ -251,28 +251,6 @@
                 </div>
             </article>
 
-            <article class="publication-item">
-                <button type="button" class="paper-preview" data-clip="videos/slam-preview.mp4"
-                        aria-haspopup="dialog" aria-labelledby="slam-play slam-title">
-                    <img loading="lazy" src="images/slam-preview.webp" alt="">
-                    <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
-                    <span class="paper-duration" aria-hidden="true">0:12</span>
-                    <span hidden id="slam-play" data-i18n="pub_preview">播放预览</span>
-                </button>
-                <div class="publication-content">
-                    <span class="paper-venue paper-slam"><span data-i18n="pub_thesis">硕士论文</span> 2023</span>
-                    <h3 id="slam-title" class="publication-title">
-                        <a href="https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&amp;uniplatform=NZKPT" target="_blank" rel="noopener"><span data-i18n="pub2_title">基于形状先验的物体级 SLAM 算法研究</span></a>
-                    </h3>
-                    <p class="publication-authors"><strong>Shilong Wang</strong> · <span data-i18n="pub_hit">哈尔滨工业大学</span></p>
-                    <div class="paper-links">
-                        <a href="https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&amp;uniplatform=NZKPT" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> <span data-i18n="pub_thesis_link">学位论文</span></a>
-                        <a href="https://github.com/Winsleo/ref_liom" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="pub_code">代码</span></a>
-                        <a href="videos/ref_liom.mp4" target="_blank" rel="noopener"><i class="fas fa-video" aria-hidden="true"></i> <span data-i18n="pub_video">完整视频</span></a>
-                    </div>
-                </div>
-            </article>
-
             <p class="paper-notes" data-i18n="pub_notes">* 共同第一作者　·　† 通讯作者</p>
         </div>
 
@@ -330,14 +308,8 @@
                         <!-- <div class="project-links">
                             <span data-i18n="project1_code_link" data-i18n-html></span>
                         </div> -->
-                        <div class="project-video-preview video-btn" data-video-src="videos/IROS25.mp4">
-                            <img loading="lazy" src="images/GPGS.webp" alt="Project 1 Preview">
-                            <div class="play-icon">
-                                <i class="fas fa-play"></i>
-                            </div>
-                        </div>
                         <div class="project-video-preview video-btn" data-video-src="videos/dynamic_removal.mp4">
-                            <img loading="lazy" src="images/dynamic_removal.webp" alt="Project 1 Preview 2">
+                            <img loading="lazy" src="images/dynamic_removal.webp" alt="Dynamic object removal">
                             <div class="play-icon">
                                 <i class="fas fa-play"></i>
                             </div>
@@ -460,18 +432,18 @@
                         </div>
                     </div>
                     <div class="project-content">
-                        <h3 data-i18n="project_thesis_title"></h3>
+                        <h3 id="slam-title" data-i18n="project_thesis_title"></h3>
                         <p class="project-description" data-i18n="project_thesis_desc"></p>
                         <div class="project-links">
-                            <span data-i18n="project_thesis_pdf_link" data-i18n-html></span>
-                            <span data-i18n="project_thesis_code_link" data-i18n-html></span>
+                            <a class="btn-code" href="https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&amp;uniplatform=NZKPT" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> <span data-i18n="project_thesis_link">学位论文</span></a>
+                            <a class="btn-code" href="https://github.com/Winsleo/ref_liom" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="pub_code">代码</span></a>
                         </div>
-                        <div class="project-video-preview video-btn" data-video-src="videos/ref_liom.mp4">
-                            <img loading="lazy" src="images/ref_liom.webp" alt="Master Thesis Preview">
-                            <div class="play-icon">
-                                <i class="fas fa-play"></i>
-                            </div>
-                        </div>
+                        <button type="button" class="project-video-preview video-btn" data-video-src="videos/ref_liom.mp4"
+                                aria-labelledby="slam-play slam-title">
+                            <img loading="lazy" src="images/ref_liom.webp" alt="">
+                            <span class="play-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
+                            <span hidden id="slam-play" data-i18n="pub_play_full">播放完整视频</span>
+                        </button>
                     </div>
                 </div>
 
