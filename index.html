@@ -11,7 +11,7 @@
     <meta name="twitter:card" content="summary">
     <link rel="icon" href="images/profile.webp" type="image/webp">
     <title data-i18n="headTitle"></title>
-    <link rel="stylesheet" href="styles.css?v=af5479958e">
+    <link rel="stylesheet" href="styles.css?v=ead94f209d">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -270,53 +270,125 @@
     </section>
 
     <!-- Projects -->
-    <section id="projects" class="projects">
+    <section id="projects" class="projects" aria-labelledby="projects-heading">
         <div class="container">
-            <h2 class="section-title" data-i18n="projects_section_title">项目介绍</h2>
-            
-            <div class="projects-categories">
-                <div class="category-tab active" data-category="research" data-i18n="tab_research">研究项目</div>
-                <div class="category-tab" data-category="software" data-i18n="tab_software">软件项目</div>
-                <div class="category-tab" data-category="personal" data-i18n="tab_personal">实操项目</div>
-            </div>
-            
-            <div class="projects-grid">
-                <div class="project-card research" data-category="research">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-building"></i>
-                        </div>
-                        <div class="project-meta">
-                            <span class="project-type" data-i18n="project1_type"></span>
-                            <span class="project-period">2023.08 - 2025.04</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 data-i18n="project1_title"></h3>
-                        <p class="project-description" data-i18n="project1_desc">
-                        </p>
-                        <div class="project-highlights">
-                            <div class="highlight-item">
-                                <i class="fas fa-lightbulb"></i>
-                                <span data-i18n="project1_h1"></span>
-                            </div>
-                            <div class="highlight-item">
-                                <i class="fas fa-satellite-dish"></i>
-                                <span data-i18n="project1_h2"></span>
-                            </div>
-                        </div>
-                        <!-- <div class="project-links">
-                            <span data-i18n="project1_code_link" data-i18n-html></span>
-                        </div> -->
-                        <div class="project-video-preview video-btn" data-video-src="videos/dynamic_removal.mp4">
-                            <img loading="lazy" src="images/dynamic_removal.webp" alt="Dynamic object removal">
-                            <div class="play-icon">
-                                <i class="fas fa-play"></i>
-                            </div>
-                        </div>
-                    </div>
+            <div class="projects-heading-bar">
+                <h2 id="projects-heading" data-i18n="projects_section_title">项目与经历</h2>
+                <div class="projects-categories" role="group" aria-labelledby="projects-heading">
+                    <button type="button" class="category-tab active" aria-controls="research-projects" aria-pressed="true">
+                        <span class="full-tab" data-i18n="tab_research">研究项目</span>
+                        <span class="short-tab" data-i18n="tab_research_short">研究项目</span>
+                    </button>
+                    <button type="button" class="category-tab" aria-controls="competition-projects" aria-pressed="false" data-i18n="tab_software">竞赛项目</button>
+                    <button type="button" class="category-tab" aria-controls="hands-on-projects" aria-pressed="false">
+                        <span class="full-tab" data-i18n="tab_personal">实操项目</span>
+                        <span class="short-tab" data-i18n="tab_personal_short">实操项目</span>
+                    </button>
                 </div>
+            </div>
 
+            <div id="research-projects">
+                <article class="research-project" aria-labelledby="reconstruction-title">
+                    <button type="button" class="research-preview video-btn" data-video-src="videos/dynamic_removal.mp4"
+                            aria-haspopup="dialog" aria-labelledby="reconstruction-play reconstruction-title">
+                        <img loading="lazy" src="images/dynamic_removal.webp" alt="">
+                        <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                        <span class="paper-duration" aria-hidden="true">0:10</span>
+                        <span hidden id="reconstruction-play" data-i18n="pub_play_full">播放完整视频</span>
+                    </button>
+                    <div>
+                        <div class="research-meta">
+                            <span class="research-dates">2023.08 – 2025.04</span>
+                            <span data-i18n="project1_type"></span>
+                        </div>
+                        <h3 id="reconstruction-title" data-i18n="project1_title"></h3>
+                        <p data-i18n="project1_desc"></p>
+                        <div class="paper-links">
+                            <details>
+                                <summary><span data-i18n="project_highlights">项目要点</span> <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                                <ul>
+                                    <li data-i18n="project1_h1"></li>
+                                    <li data-i18n="project1_h2"></li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="research-project" aria-labelledby="video-nav-title">
+                    <button type="button" class="research-preview video-btn" data-video-src="videos/Video-LLM-Nav.mp4"
+                            aria-haspopup="dialog" aria-labelledby="video-nav-play video-nav-title">
+                        <img loading="lazy" src="images/Video-LLM-Nav.webp" alt="">
+                        <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                        <span class="paper-duration" aria-hidden="true">1:28</span>
+                        <span hidden id="video-nav-play" data-i18n="pub_play_full">播放完整视频</span>
+                    </button>
+                    <div>
+                        <div class="research-meta">
+                            <span class="research-dates">2024.04 – 2024.08</span>
+                            <span data-i18n="project_nav1_type"></span>
+                        </div>
+                        <h3 id="video-nav-title" data-i18n="project_nav1_title"></h3>
+                        <p data-i18n="project_nav1_desc"></p>
+                        <div class="paper-links">
+                            <span data-i18n="project_nav1_code_link" data-i18n-html></span>
+                            <span data-i18n="project_nav1_code_link2" data-i18n-html></span>
+                            <details>
+                                <summary><span data-i18n="project_highlights">项目要点</span> <i class="fas fa-chevron-down" aria-hidden="true"></i></summary>
+                                <ul>
+                                    <li data-i18n="project_nav1_h1"></li>
+                                    <li data-i18n="project_nav1_h2"></li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="research-project" aria-labelledby="image-nav-title">
+                    <button type="button" class="research-preview video-btn" data-video-src="videos/ImageGoal-Nav.mp4"
+                            aria-haspopup="dialog" aria-labelledby="image-nav-play image-nav-title">
+                        <img loading="lazy" src="images/ImageGoal-Nav.webp" alt="">
+                        <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                        <span class="paper-duration" aria-hidden="true">4:05</span>
+                        <span hidden id="image-nav-play" data-i18n="pub_play_full">播放完整视频</span>
+                    </button>
+                    <div>
+                        <div class="research-meta">
+                            <span class="research-dates">2024.02 – 2024.04</span>
+                            <span data-i18n="project_nav2_type"></span>
+                        </div>
+                        <h3 id="image-nav-title" data-i18n="project_nav2_title"></h3>
+                        <p data-i18n="project_nav2_desc"></p>
+                        <div class="paper-links">
+                            <span data-i18n="project_nav2_blog_link" data-i18n-html></span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="research-project" aria-labelledby="slam-title">
+                    <button type="button" class="research-preview video-btn" data-video-src="videos/ref_liom.mp4"
+                            aria-haspopup="dialog" aria-labelledby="slam-play slam-title">
+                        <img loading="lazy" src="images/ref_liom.webp" alt="">
+                        <span class="paper-play" aria-hidden="true"><i class="fas fa-play"></i></span>
+                        <span class="paper-duration" aria-hidden="true">0:36</span>
+                        <span hidden id="slam-play" data-i18n="pub_play_full">播放完整视频</span>
+                    </button>
+                    <div>
+                        <div class="research-meta">
+                            <span class="research-dates">2022 – 2023</span>
+                            <span data-i18n="project_thesis_type"></span>
+                        </div>
+                        <h3 id="slam-title" data-i18n="project_thesis_title"></h3>
+                        <p data-i18n="project_thesis_desc"></p>
+                        <div class="paper-links">
+                            <a href="https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&amp;uniplatform=NZKPT" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> <span data-i18n="project_thesis_link">学位论文</span></a>
+                            <a href="https://github.com/Winsleo/ref_liom" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="pub_code">代码</span></a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="projects-grid" id="competition-projects" hidden>
                 <div class="project-card software" data-category="software">
                     <div class="project-header">
                         <div class="project-icon">
@@ -357,96 +429,9 @@
                         </div>
                     </div>
                 </div>
+            </div>
 
-                <div class="project-card research" data-category="research">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-route"></i>
-                        </div>
-                        <div class="project-meta">
-                            <span class="project-type" data-i18n="project_nav1_type"></span>
-                            <span class="project-period">2024.04 - 2024.08</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 data-i18n="project_nav1_title"></h3>
-                        <p class="project-description" data-i18n="project_nav1_desc">
-                        </p>
-                        <div class="project-highlights">
-                            <div class="highlight-item">
-                                <i class="fas fa-brain"></i>
-                                <span data-i18n="project_nav1_h1"></span>
-                            </div>
-                            <div class="highlight-item">
-                                <i class="fas fa-video"></i>
-                                <span data-i18n="project_nav1_h2"></span>
-                            </div>
-                        </div>
-                        <div class="project-links">
-                            <span data-i18n="project_nav1_code_link" data-i18n-html></span>
-                            <span data-i18n="project_nav1_code_link2" data-i18n-html></span>
-                        </div>
-                        <div class="project-video-preview video-btn" data-video-src="videos/Video-LLM-Nav.mp4">
-                            <img loading="lazy" src="images/Video-LLM-Nav.webp" alt="Video-LLM Navigation Preview">
-                            <div class="play-icon">
-                                <i class="fas fa-play"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card research" data-category="research">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-crosshairs"></i>
-                        </div>
-                        <div class="project-meta">
-                            <span class="project-type" data-i18n="project_nav2_type"></span>
-                            <span class="project-period">2024.02 - 2024.04</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 data-i18n="project_nav2_title"></h3>
-                        <p class="project-description" data-i18n="project_nav2_desc">
-                        </p>
-                        <div class="project-links">
-                            <span data-i18n="project_nav2_blog_link" data-i18n-html></span>
-                        </div>
-                        <div class="project-video-preview video-btn" data-video-src="videos/ImageGoal-Nav.mp4">
-                            <img loading="lazy" src="images/ImageGoal-Nav.webp" alt="Image Goal Navigation Preview">
-                            <div class="play-icon">
-                                <i class="fas fa-play"></i>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card research" data-category="research">
-                    <div class="project-header">
-                        <div class="project-icon">
-                            <i class="fas fa-graduation-cap"></i>
-                        </div>
-                        <div class="project-meta">
-                            <span class="project-type" data-i18n="project_thesis_type"></span>
-                            <span class="project-period">2022 - 2023</span>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3 id="slam-title" data-i18n="project_thesis_title"></h3>
-                        <p class="project-description" data-i18n="project_thesis_desc"></p>
-                        <div class="project-links">
-                            <a class="btn-code" href="https://kns.cnki.net/kcms2/article/abstract?v=0xftKHkdwWTY49VEI4Z7h87WKVmMTQW-_pHAWTkcOgYwzmSO1EcYD3njDtIe9abhiwcptH9ukmdviVylb0xLqD_rgi0nQx6OKm6XEyJOXf5WWDuPWHp48xwZVh_OVI_lbWmFCUj2j-jXJh5mNTPVScKrH43D1SZ7snKfY84cBtc=&amp;uniplatform=NZKPT" target="_blank" rel="noopener"><i class="fas fa-file-lines" aria-hidden="true"></i> <span data-i18n="project_thesis_link">学位论文</span></a>
-                            <a class="btn-code" href="https://github.com/Winsleo/ref_liom" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> <span data-i18n="pub_code">代码</span></a>
-                        </div>
-                        <button type="button" class="project-video-preview video-btn" data-video-src="videos/ref_liom.mp4"
-                                aria-labelledby="slam-play slam-title">
-                            <img loading="lazy" src="images/ref_liom.webp" alt="">
-                            <span class="play-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
-                            <span hidden id="slam-play" data-i18n="pub_play_full">播放完整视频</span>
-                        </button>
-                    </div>
-                </div>
-
+            <div class="projects-grid" id="hands-on-projects" hidden>
                 <div class="project-card personal" data-category="personal">
                     <div class="project-header">
                         <div class="project-icon">
@@ -527,7 +512,6 @@
                         </div>
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
@@ -637,8 +621,8 @@
         </div>
     </footer>
 
-    <script src="translations.js"></script>
-    <script src="script.js"></script>
+    <script src="translations.js?v=b4ddbe1885"></script>
+    <script src="script.js?v=4067405623"></script>
     <script src="worldfield.js"></script>
     <script src="theme-toggle.js"></script>
 </body>

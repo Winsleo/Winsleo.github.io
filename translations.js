@@ -99,10 +99,13 @@ const translations = {
         // Projects
         "projects_section_title": "项目与经历",
         "tab_research": "研究项目",
+        "tab_research_short": "研究项目",
+        "project_highlights": "项目要点",
         "tab_software": "竞赛项目",
         "tab_personal": "实操项目",
+        "tab_personal_short": "实操项目",
 
-        "project1_type": "华为云物理智能创新lab",
+        "project1_type": "华为云物理智能创新 Lab",
         "project1_title": "使用重建合成数据赋能具身智能模型",
         "project1_desc": "作为技术骨干，开发了GPGS算法及动态物体滤除算法，实现了几何精准、视觉真实的三维重建，为具身智能模型生产高质量训练数据和逼真的测试环境。",
         "project1_h1": "Real2Sim: 开发的GPGS算法重建环境被多个客户用作模型训练场",
@@ -118,18 +121,18 @@ const translations = {
         "project2_award_link": "<a href=\"https://www.robomaster.com/zh-CN/resource/pages/announcement/1339\" class=\"btn-code\"><i class=\"fas fa-award\"></i> 获奖链接</a>",
         "project2_code_link": "<a href=\"https://github.com/Winsleo\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> 代码</a>",
         
-        "project_nav1_type": "华为云物理智能创新lab",
+        "project_nav1_type": "华为云物理智能创新 Lab",
         "project_nav1_title": "基于视频理解的语义导航",
         "project_nav1_desc": "利用视频大模型理解视频中的环境语义，实现基于自然语言指令的智能导航。通过多模态融合，让机器人能够理解复杂场景并执行高级导航任务。",
         "project_nav1_h1": "集成视频大模型，实现语义理解与场景认知",
         "project_nav1_h2": "支持自然语言指令，提升导航的智能化和交互性",
-        "project_nav1_code_link": "<a href=\"https://github.com/Winsleo/LLM_Navigation.git\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> 代码1</a>",
-        "project_nav1_code_link2": "<a href=\"https://github.com/Winsleo/semantic_nav.git\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> 代码2</a>",
+        "project_nav1_code_link": "<a href=\"https://github.com/Winsleo/LLM_Navigation.git\" target=\"_blank\" rel=\"noopener\"><i class=\"fab fa-github\"></i> LLM_Navigation</a>",
+        "project_nav1_code_link2": "<a href=\"https://github.com/Winsleo/semantic_nav.git\" target=\"_blank\" rel=\"noopener\"><i class=\"fab fa-github\"></i> semantic_nav</a>",
         
-        "project_nav2_type": "华为云物理智能创新lab",
+        "project_nav2_type": "华为云物理智能创新 Lab",
         "project_nav2_title": "图像目标导航算法真机部署",
         "project_nav2_desc": "基于Diffusion Policy的端到端图像目标导航算法部署到真实机器人平台，实现基于视觉的目标识别与路径规划。",
-        "project_nav2_blog_link": "<a href=\"https://blog.csdn.net/wsl_longwudi/article/details/148709926?fromshare=blogdetail&sharetype=blogdetail&sharerId=148709926&sharerefer=PC&sharesource=wsl_longwudi&sharefrom=from_link\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> 博客</a>",
+        "project_nav2_blog_link": "<a href=\"https://blog.csdn.net/wsl_longwudi/article/details/148709926?fromshare=blogdetail&sharetype=blogdetail&sharerId=148709926&sharerefer=PC&sharesource=wsl_longwudi&sharefrom=from_link\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-book-open\"></i> 博客</a>",
         
         "project3_type": "英伟达 CUDA on Arm Platform 夏令营",
         "project3_title": "GPU加速项目实践",
@@ -281,8 +284,11 @@ const translations = {
         // Projects
         "projects_section_title": "Projects & Experience",
         "tab_research": "Research Projects",
+        "tab_research_short": "Research",
+        "project_highlights": "Highlights",
         "tab_software": "Competitions",
         "tab_personal": "Hands-on Projects",
+        "tab_personal_short": "Hands-on",
 
         "project1_type": "Huawei Cloud Physical Intelligence Innovation Lab",
         "project1_title": "Empowering Embodied AI with Reconstructed Synthetic Data",
@@ -305,13 +311,13 @@ const translations = {
         "project_nav1_desc": "Leverage video large models to understand environmental semantics in videos, enabling intelligent navigation based on natural language instructions. Through multimodal fusion, robots can understand complex scenes and execute advanced navigation tasks.",
         "project_nav1_h1": "Integrate video large models for semantic understanding and scene cognition",
         "project_nav1_h2": "Support natural language instructions to enhance navigation intelligence and interactivity",
-        "project_nav1_code_link": "<a href=\"https://github.com/Winsleo/LLM_Navigation.git\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> Code1</a>",
-        "project_nav1_code_link2": "<a href=\"https://github.com/Winsleo/semantic_nav.git\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> Code2</a>",
+        "project_nav1_code_link": "<a href=\"https://github.com/Winsleo/LLM_Navigation.git\" target=\"_blank\" rel=\"noopener\"><i class=\"fab fa-github\"></i> LLM_Navigation</a>",
+        "project_nav1_code_link2": "<a href=\"https://github.com/Winsleo/semantic_nav.git\" target=\"_blank\" rel=\"noopener\"><i class=\"fab fa-github\"></i> semantic_nav</a>",
         
         "project_nav2_type": "Huawei Cloud Physical Intelligence Innovation Lab",
         "project_nav2_title": "Real Robot Deployment of Image Goal Navigation Algorithm",
         "project_nav2_desc": "Deploy end-to-end image goal navigation algorithm based on Diffusion Policy to real robot platforms, achieving visual target recognition and path planning.",
-        "project_nav2_blog_link": "<a href=\"https://blog.csdn.net/wsl_longwudi/article/details/148709926?fromshare=blogdetail&sharetype=blogdetail&sharerId=148709926&sharerefer=PC&sharesource=wsl_longwudi&sharefrom=from_link\" target=\"_blank\" rel=\"noopener\" class=\"btn-code\"><i class=\"fas fa-code\"></i> Blog</a>",
+        "project_nav2_blog_link": "<a href=\"https://blog.csdn.net/wsl_longwudi/article/details/148709926?fromshare=blogdetail&sharetype=blogdetail&sharerId=148709926&sharerefer=PC&sharesource=wsl_longwudi&sharefrom=from_link\" target=\"_blank\" rel=\"noopener\"><i class=\"fas fa-book-open\"></i> Blog</a>",
 
         "project3_type": "NVIDIA CUDA on Arm Platform Summer Camp",
         "project3_title": "GPU Acceleration Project Practice",

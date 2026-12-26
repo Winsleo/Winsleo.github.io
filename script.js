@@ -129,30 +129,19 @@ document.addEventListener('DOMContentLoaded', function() {
         clip.load();
     });
 
-    // 项目类别筛选功能
+    // Keep each category's own layout when switching panels.
     const categoryTabs = document.querySelectorAll('.category-tab');
-    const projectCards = document.querySelectorAll('.project-card');
-    
     categoryTabs.forEach(tab => {
-        tab.addEventListener('click', function() {
-            // 移除所有active类
-            categoryTabs.forEach(t => t.classList.remove('active'));
-            // 添加active类到当前标签
-            this.classList.add('active');
-            
-            const categoryValue = this.getAttribute('data-category');
-            
-            projectCards.forEach(card => {
-                if (categoryValue === 'all' || card.getAttribute('data-category') === categoryValue) {
-                    card.style.display = 'block';
-                    card.style.animation = 'fadeInUp 0.5s ease forwards';
-                } else {
-                    card.style.display = 'none';
-                }
+        tab.addEventListener('click', () => {
+            categoryTabs.forEach(button => {
+                const selected = button === tab;
+                button.classList.toggle('active', selected);
+                button.setAttribute('aria-pressed', String(selected));
+                document.getElementById(button.getAttribute('aria-controls')).hidden = !selected;
             });
         });
     });
-    
+
     // 观察器选项
     const observerOptions = {
         threshold: 0.5,
