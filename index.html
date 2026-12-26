@@ -535,7 +535,10 @@
     <!-- Video Modal -->
     <div id="video-modal" class="video-modal" aria-hidden="true">
         <div class="modal-content" role="dialog" aria-modal="true" aria-label="Project Video">
-            <span class="close-btn" aria-label="Close">&times;</span>
+            <button type="button" class="close-btn">
+                <span aria-hidden="true">&times;</span>
+                <span class="paper-sr" data-i18n="pub_close">关闭</span>
+            </button>
             <div class="video-wrapper">
                 <div class="video-status" id="video-status">
                     <div class="video-loading">
