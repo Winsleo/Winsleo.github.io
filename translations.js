@@ -143,6 +143,7 @@ const translations = {
         "project_vln_type": "Habitat · VLN",
         "project_vln_title": "VLN Platform：多模型可插拔评测与数据生成框架",
         "project_vln_desc": "一个视觉-语言导航评测平台，采用可插拔Agent架构，便于快速接入新模型并在Habitat等环境中进行多模型对比评测。",
+        "project_vln_demo": "StreamVLN 演示截图",
         "project_vln_code_link": "<a href=\"https://github.com/Winsleo/vln_platform\" target=\"_blank\" rel=\"noopener\"><i class=\"fab fa-github\"></i> 代码</a>",
         // Personal Project: legged-loco
         "project_legged_type": "Isaac Lab · NaVILA",
@@ -328,6 +329,7 @@ const translations = {
         "project_vln_type": "Habitat · VLN",
         "project_vln_title": "VLN Platform: Pluggable Multi-Model Evaluation and Data Generation Framework",
         "project_vln_desc": "A Vision-and-Language Navigation evaluation platform with a pluggable Agent architecture, enabling easy model integration and multi-model benchmarking in Habitat.",
+        "project_vln_demo": "StreamVLN demo frame",
         "project_vln_code_link": "<a href=\"https://github.com/Winsleo/vln_platform\" target=\"_blank\" rel=\"noopener\"><i class=\"fab fa-github\"></i> Code</a>",
         // Personal Project: legged-loco
         "project_legged_type": "Isaac Lab · NaVILA",

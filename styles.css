@@ -1030,6 +1030,12 @@ html:has(#paper-player[open]) { overflow: hidden; }
 
 .repo-mark i:last-child { font-size: 10px; }
 
+/* Leave the navigation map and the plot axes unobstructed. */
+.project-row[aria-labelledby="vln-title"] .repo-mark { left: 9px; right: auto; }
+.project-row[aria-labelledby="cuda-title"] img { object-fit: contain; background: white; }
+.cover-credit, .paper-links .cover-credit a { font-size: 12px; color: var(--paper-muted); }
+.paper-links .cover-credit a:hover { color: var(--paper-accent); }
+
 @media (max-width: 930px) {
     .projects-heading-bar { flex-direction: column; align-items: flex-start; margin-bottom: 26px; }
 }
